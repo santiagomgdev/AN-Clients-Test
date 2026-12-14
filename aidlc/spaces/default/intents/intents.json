@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "01a261f2-a517-77c8-bf62-de24ca0f32f0",
+    "slug": "client-admin-panel",
+    "dirName": "261210-client-admin-panel",
+    "scope": "express",
+    "status": "complete",
+    "request": "d89c569c"
+  },
+  {
+    "uuid": "01a2669f-5d2f-7995-b674-2a2fc275b3b8",
+    "slug": "client-console",
+    "dirName": "261211-client-console",
+    "scope": "express",
+    "status": "complete",
+    "request": "6fc7137d"
+  },
+  {
+    "uuid": "01a2763b-bd2d-777d-a371-509e99747c67",
+    "slug": "client-password-setup",
+    "dirName": "261214-client-password-setup",
+    "scope": "bugfix",
+    "status": "complete",
+    "request": "a51aa7a6"
+  }
+]
